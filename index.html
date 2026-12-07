@@ -14,6 +14,7 @@
 <body>
 
 <header class="nav" id="nav">
+  <span class="nav-progress" aria-hidden="true"></span>
   <nav class="nav-links" id="navLinks" aria-label="Primary">
     <a href="#collection">Stones</a>
     <a href="#formats">Formats</a>
@@ -339,11 +340,16 @@
 </footer>
 
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" hidden>
-  <button class="lb-close" id="lbClose">Close</button>
+  <div class="lb-bar">
+    <span class="lb-count" id="lbCount"></span>
+    <button class="lb-close" id="lbClose">Close</button>
+  </div>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
   <figure>
     <img id="lbImg" alt="" />
     <figcaption id="lbCap"></figcaption>
   </figure>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next image"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
 </div>
 
 <script src="js/main.js"></script>
